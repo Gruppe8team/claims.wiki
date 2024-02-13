@@ -9,5 +9,5 @@ Wiki Written by Cyrus Yang:
 ### - [Advisor](https://github.com/Gruppe8team/claims/wiki/Advisor)
 ### - [Customer](https://github.com/Gruppe8team/claims/wiki/Customer)
 ### - [Claims](https://github.com/Gruppe8team/claims/wiki/Claims)
-### - [Policy](https://github.com/Gruppe8team/claims/wiki/Policy)
+### - [Policies](https://github.com/Gruppe8team/claims/wiki/Policies)
 ### - [Vehicle](https://github.com/Gruppe8team/claims/wiki/Vehicle)
