@@ -8,6 +8,6 @@ Wiki Written by Cyrus Yang:
 ### - [User](https://github.com/Gruppe8team/claims/wiki/User)
 ### - [Advisor](https://github.com/Gruppe8team/claims/wiki/Advisor)
 ### - [Customer](https://github.com/Gruppe8team/claims/wiki/Customer)
-### - Claims
-### - Policy
-### - Vehicle
+### - [Claims](https://github.com/Gruppe8team/claims/wiki/Claims)
+### - [Policy](https://github.com/Gruppe8team/claims/wiki/Policy)
+### - [Vehicle](https://github.com/Gruppe8team/claims/wiki/Vehicle)
