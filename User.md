@@ -37,9 +37,9 @@ Author: Cyrus Yang (light touchups by Kyle Williamson)
 
 ## Setter Methods:
 
-**changePassword(String pass): ** Method to change the user's password.
+**changePassword(String pass):** Method to change the user's password.
 
-**changeEmail(String email): ** Method to change the user's email address.
+**changeEmail(String email):** Method to change the user's email address.
 
 **changeFirstName(String firstName):** Method to change the user's first name.
 
