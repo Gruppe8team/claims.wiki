@@ -1,4 +1,4 @@
-# User Class
+# Customer Class
 A subclass of the User class. It introduces new fields: address, phoneNumber, sex, age, and a list of Vehicle objects (vehicles).
 Constructors allow the instantiation of a Customer object with or without specific attribute values.
 Author: Kyle Williamson
