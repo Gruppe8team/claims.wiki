@@ -1,5 +1,6 @@
 # Policies Class
 This class is designed to act as the policy information retention, with each feature changing the system's values.
+Author: Tejae
 
 ## Class Attributes:
 
