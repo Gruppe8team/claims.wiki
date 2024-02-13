@@ -2,6 +2,8 @@
 
 Advisor is a subclass of the User class. It introduces two new fields: List<Customer> clients to store a list of clients and List<Claims> managedClaims to store a list of managed claims. Mainly Used to deal with managing claims and others.
 
+Author:  Jiaye Chen 
+
 ## Additional Subset Elements
 **clients:** A list of Customer objects representing the clients associated with the advisor.
 
