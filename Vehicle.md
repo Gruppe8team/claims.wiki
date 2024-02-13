@@ -1,7 +1,7 @@
 # Vehicle Class
 This class is designed to act as the Vehicle information retention, with each feature changing the system's values.
 
-Author: Joshua Zuker (Multiple others have fixed)
+Author: Julianna Silva
 
 ## Class Attributes:
 
