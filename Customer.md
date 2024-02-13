@@ -43,7 +43,8 @@ Getter and Setter Methods:
 **setPhoneNumber():** Sets the Phone Number
 
 ## Other Methods (relates to the Vehicle Class)
-addVehicle(Vehicle vehicle): Method to add a vehicle to the list of vehicles.
+
+**addVehicle(Vehicle vehicle):** Method to add a vehicle to the list of vehicles.
 
 **removeVehicle(Vehicle vehicle):** Method to remove a vehicle from the list of vehicles.
 
