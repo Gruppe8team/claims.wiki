@@ -5,15 +5,15 @@ Author: Cyrus Yang (light touchups by Kyle Williamson)
 
 ## Class Attributes:
 
-**userID: ** An integer representing the user's ID.
+**userID:** An integer representing the user's ID.
 
 **passwordKey:** A string representing the user's password.
 
-**firstName: ** A string representing the user's first name.
+**firstName:** A string representing the user's first name.
 
-**lastName: ** A string representing the user's last name.
+**lastName:** A string representing the user's last name.
 
-**email: ** A string representing the user's email address.
+**email:** A string representing the user's email address.
 
 ## Constructors:
 
@@ -21,17 +21,17 @@ Author: Cyrus Yang (light touchups by Kyle Williamson)
 
 **public User(int userID, String pass, String fName, String lName, String email):** Constructor for creating new user accounts with specified values.
 
-**public User(User user): ** Constructor for creating a new user object based on an existing User object.
+**public User(User user):** Constructor for creating a new user object based on an existing User object.
 
 ## Getter Methods:
 
 **getUserID():** gets Username
 
-**getPasswordKey(): ** gets Password
+**getPasswordKey():** gets Password
 
 **getFirstName():** gets FirstName
 
-**getLastName(): ** gets LastName
+**getLastName():** gets LastName
 
 **getEmail()):** gets Email
 
