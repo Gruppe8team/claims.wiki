@@ -5,11 +5,11 @@ Author: Cyrus Yang (light touchups by Kyle Williamson)
 
 ## Class Attributes:
 
-userID: An integer representing the user's ID.
-passwordKey: A string representing the user's password.
-firstName: A string representing the user's first name.
-lastName: A string representing the user's last name.
-email: A string representing the user's email address.
+**userID: **An integer representing the user's ID.
+**passwordKey:** A string representing the user's password.
+**firstName: **A string representing the user's first name.
+**lastName: **A string representing the user's last name.
+**email: **A string representing the user's email address.
 
 ## Constructors:
 
