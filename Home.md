@@ -2,6 +2,7 @@
 **Within this collection explains all the important codes and explanations.
 Click on the links below to learn more about each class:**
 Wiki Written by Cyrus Yang:
+## Warning! The current wiki is deprecated, please wait as updates will be added in later conditions
 
 ## Directory of Classes:
 
