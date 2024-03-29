@@ -1,5 +1,5 @@
-##Methods
+##Methods##
 
-**OnLogin
+**OnLogin**
 
-**OnRegister
+**OnRegister**
