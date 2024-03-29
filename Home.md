@@ -14,3 +14,5 @@ Wiki Written by Cyrus Yang:
 ### - [Vehicle](https://github.com/Gruppe8team/claims/wiki/Vehicle)
 
 ## Controllers:
+
+## - [Features](https://github.com/Gruppe8team/claims/wiki/Features)
