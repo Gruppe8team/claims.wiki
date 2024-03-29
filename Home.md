@@ -12,3 +12,5 @@ Wiki Written by Cyrus Yang:
 ### - [Claims](https://github.com/Gruppe8team/claims/wiki/Claims)
 ### - [Policies](https://github.com/Gruppe8team/claims/wiki/Policies)
 ### - [Vehicle](https://github.com/Gruppe8team/claims/wiki/Vehicle)
+
+## Controllers:
