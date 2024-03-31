@@ -6,4 +6,4 @@
 ## **[Advisor Features](https://github.com/Gruppe8team/claims/wiki/Advisor-Features)**
 
 ## **[Admin Features](https://github.com/Gruppe8team/claims/wiki/Admin-Features)**
-### Password Security, Age Restriction
+### Account Controller, Password Security, User Type Switch, All Info Access, Visible Logo Design, Unique Account, Age Restriction
