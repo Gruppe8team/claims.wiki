@@ -18,12 +18,12 @@ Wiki Written by Cyrus Yang:
 
 ## Directory of Classes:
 
-### - [User](https://github.com/Gruppe8team/claims/wiki/User)
-### - [Advisor](https://github.com/Gruppe8team/claims/wiki/Advisor)
-### - [Customer](https://github.com/Gruppe8team/claims/wiki/Customer)
-### - [Claims](https://github.com/Gruppe8team/claims/wiki/Claims)
-### - [Policies](https://github.com/Gruppe8team/claims/wiki/Policies)
-### - [Vehicle](https://github.com/Gruppe8team/claims/wiki/Vehicle)
+   - ### [User](https://github.com/Gruppe8team/claims/wiki/User)
+   - ### [Advisor](https://github.com/Gruppe8team/claims/wiki/Advisor)
+   - ### [Customer](https://github.com/Gruppe8team/claims/wiki/Customer)
+   - ### [Claims](https://github.com/Gruppe8team/claims/wiki/Claims)
+   - ### [Policies](https://github.com/Gruppe8team/claims/wiki/Policies)
+   - ### [Vehicle](https://github.com/Gruppe8team/claims/wiki/Vehicle)
 
 ## Controllers:
 
