@@ -1,1 +1,1 @@
-### **The Features of AutoClaim**
+### **The Features of AutoClaim:**
