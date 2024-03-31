@@ -11,7 +11,11 @@
    - Claim Tracker
 
 ## **[Advisor Features](https://github.com/Gruppe8team/claims/wiki/Advisor-Features)**
-### Claim Review, Claim File Access, Status Update, History Review
+### 
+   - Claim Review
+   - Claim File Access
+   - Status Update
+   - History Review
 
 ## **[Admin Features](https://github.com/Gruppe8team/claims/wiki/Admin-Features)**
 ### Account Controller, Password Security, User Type Switch, All Info Access, Visible Logo Design, Unique Account, Age Restriction
