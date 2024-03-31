@@ -1,6 +1,6 @@
 # **The Features of AutoClaim:**
 
-## **Customer Features**
+## **[Customer Features](https://github.com/Gruppe8team/claims/wiki/Customer-Features)**
 ### Remote Service:
 ////
 ### User-friendly Registration:
