@@ -7,8 +7,9 @@
    - #### [Cyrus Yang](https://github.com/Gruppe8team/claims)
    - #### [Julianna Silva](https://github.com/jumrsYU/claims)
 ## 
-
-## **This page is for the main wiki explanation of the Claims Program.**
+#### **This page is for the main wiki explanation of AutoClaim.**
+## Project Description:
+### //aaa
 **Within this collection explains all the important codes and explanations.
 Click on the links below to learn more about each class:**
 Wiki Written by Cyrus Yang:
