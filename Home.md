@@ -19,7 +19,7 @@ Wiki Written by Cyrus Yang:
 
 ## Controllers:
 
-## [Features:](https://github.com/Gruppe8team/claims/wiki/Features)
+### [Features:](https://github.com/Gruppe8team/claims/wiki/Features)
 ### Customer Features ---
 ### Advisor Features ---
 ### Admin Features ---
