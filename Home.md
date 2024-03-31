@@ -2,11 +2,11 @@
 ## Team8
 ## Members of Our Team: 
    - #### [Jiaye Chen](https://github.com/JiayeC/claims)
-   - #### [Joshua Zuker]()
-   - #### [Tejae Whitley]()
+   - #### [Joshua Zuker](https://github.com/zuker-joshua/claims)
+   - #### [Tejae Whitley](https://github.com/TejaeW11/claims)
    - #### [Kyle Williamson](https://github.com/kawilliam/claims)
-   - #### [Cyrus Yang]()
-   - #### [Julianna Silva]()
+   - #### [Cyrus Yang](https://github.com/Gruppe8team/claims)
+   - #### [Julianna Silva](https://github.com/jumrsYU/claims)
 
 ### **This page is for the main wiki explanation of the Claims Program.**
 **Within this collection explains all the important codes and explanations.
