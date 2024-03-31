@@ -4,10 +4,10 @@
 
 ### User Type Switch:
 
-### Claim Review:
+### All Info Access:
 
-### Claim Review:
+### Visible Logo Design:
 
-### Claim Review:
+### Unique Account:
 
-### Claim Review:
+### Age Restriction:
