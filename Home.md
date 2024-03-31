@@ -1,3 +1,7 @@
+## AutoClaim
+### Team8
+### Members of Our Team: Jiaye Chen, Joshua Zuker, Tejae Whitley, Kyle Williamson, Cyrus Yang, Julianna Silva
+
 ### **This page is for the main wiki explanation of the Claims Program.**
 **Within this collection explains all the important codes and explanations.
 Click on the links below to learn more about each class:**
