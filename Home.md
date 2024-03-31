@@ -1,5 +1,4 @@
-## AutoClaim
-## Team8
+# AutoClaim --- Team8
 ## Members of Our Team: 
    - #### [Jiaye Chen](https://github.com/JiayeC/claims)
    - #### [Joshua Zuker](https://github.com/zuker-joshua/claims)
