@@ -4,7 +4,7 @@
    - #### Jiaye Chen
    - #### Joshua Zuker
    - #### Tejae Whitley
-   - #### Kyle Williamson
+   - #### [Kyle Williamson](https://github.com/kawilliam/claims)
    - #### Cyrus Yang
    - #### Julianna Silva
 
