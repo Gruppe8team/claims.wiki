@@ -20,6 +20,6 @@ Wiki Written by Cyrus Yang:
 ## Controllers:
 
 ## [Features:](https://github.com/Gruppe8team/claims/wiki/Features)
-### [Customer Features](https://github.com/Gruppe8team/claims/wiki/Customer-Features)
-### [Advisor Features](https://github.com/Gruppe8team/claims/wiki/Advisor-Features)
-### [Admin Features](https://github.com/Gruppe8team/claims/wiki/Admin-Features)
+   - ### [Customer Features](https://github.com/Gruppe8team/claims/wiki/Customer-Features)
+   - ### [Advisor Features](https://github.com/Gruppe8team/claims/wiki/Advisor-Features)
+   - ### [Admin Features](https://github.com/Gruppe8team/claims/wiki/Admin-Features)
