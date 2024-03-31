@@ -1,6 +1,6 @@
-## **The Features of AutoClaim:**
+# **The Features of AutoClaim:**
 
-## **Customer Features**
+## **Customer Features
 ### Remote Service:
 ////
 ### User-friendly Registration:
@@ -21,7 +21,7 @@
 ////
 ### Claim Tracker:
 ////
-
+**
 
 ### Claim Tracker:
 ////
