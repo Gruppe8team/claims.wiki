@@ -1,6 +1,6 @@
 ## AutoClaim
 ## Team8
-Members of Our Team: 
+## Members of Our Team: 
    - #### Jiaye Chen
    - #### Joshua Zuker
    - #### Tejae Whitley
