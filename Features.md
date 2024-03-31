@@ -11,8 +11,7 @@
    - Claim Tracker
 
 ## **[Advisor Features](https://github.com/Gruppe8team/claims/wiki/Advisor-Features)**
-### 
-   - Claim Review
+   - ### Claim Review
    - Claim File Access
    - Status Update
    - History Review
