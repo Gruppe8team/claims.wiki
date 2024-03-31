@@ -1,3 +1,3 @@
 ## **The Features of AutoClaim:**
-## Password Security:
-## Age Restriction:
+### Password Security:
+### Age Restriction:
