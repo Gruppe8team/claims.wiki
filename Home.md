@@ -6,6 +6,7 @@
    - #### [Kyle Williamson](https://github.com/kawilliam/claims)
    - #### [Cyrus Yang](https://github.com/Gruppe8team/claims)
    - #### [Julianna Silva](https://github.com/jumrsYU/claims)
+## 
 
 ## **This page is for the main wiki explanation of the Claims Program.**
 **Within this collection explains all the important codes and explanations.
