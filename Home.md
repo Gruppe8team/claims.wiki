@@ -38,7 +38,7 @@ Wiki Written by Cyrus Yang & Jiaye Chen:
 
 ## Controllers:
    - ### [Claim Cell Controller](https://github.com/Gruppe8team/claims/wiki/Claim-Cell-Controller)
-   - ### [Claim Cell Controller](https://github.com/Gruppe8team/claims/wiki/Claim-Cell-Controller)
+   - ### [Error Login Issues](https://github.com/Gruppe8team/claims/wiki/Error-Login-Issues)
 
 ## [Features:](https://github.com/Gruppe8team/claims/wiki/Features)
    - ### [Customer Features](https://github.com/Gruppe8team/claims/wiki/Customer-Features)
