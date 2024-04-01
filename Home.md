@@ -8,7 +8,9 @@
    - #### [Julianna Silva](https://github.com/jumrsYU/claims)
 ## 
 #### **This page is for the main wiki explanation of AutoClaim.**
-#### **The way to run AutoClaim >>> run [AutoClaim.java](https://github.com/Gruppe8team/claims/blob/main/src/main/java/claims/AutoClaim.java) in your IDE.**
+#### **The way to run AutoClaim >>> **
+#### **1. Download the full repository from [here](https://github.com/Gruppe8team/claims).
+#### **2. Run [AutoClaim.java](https://github.com/Gruppe8team/claims/blob/main/src/main/java/claims/AutoClaim.java) in your IDE.**
 ## 
 
 ## Project Description: AutoClaim
