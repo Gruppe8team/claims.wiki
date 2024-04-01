@@ -1,4 +1,4 @@
-# AdminAdvisorsController Class
+# AdminAdvisorsController
 Controller for managing the display of advisors in the admin panel.
 
 Author: Jiaye Chen
