@@ -37,6 +37,7 @@ Wiki Written by Cyrus Yang & Jiaye Chen:
    - ### [Model](https://github.com/Gruppe8team/claims/wiki/Model)
 
 ## Controllers:
+   - ### [Claim Cell Controller](https://github.com/Gruppe8team/claims/wiki/Claim-Cell-Controller)
 
 ## [Features:](https://github.com/Gruppe8team/claims/wiki/Features)
    - ### [Customer Features](https://github.com/Gruppe8team/claims/wiki/Customer-Features)
