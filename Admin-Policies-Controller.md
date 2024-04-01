@@ -1,0 +1,1 @@
+The AdminPoliciesController class appears to be a placeholder without any specific implementation or fields. Typically, a controller class in a JavaFX application would contain fields representing the components of the corresponding FXML file and methods to handle their behavior or interaction with the model.
