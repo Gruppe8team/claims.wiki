@@ -8,11 +8,15 @@
    - #### [Julianna Silva](https://github.com/jumrsYU/claims)
 ## 
 #### **This page is for the main wiki explanation of AutoClaim.**
-#### **The way to run AutoClaim >>>**
+### **The way to run AutoClaim >>>**
 #### **1. Download the full repository from [here](https://github.com/Gruppe8team/claims).**
 #### **2. Configure your Java version, make sure it's Java 17.**
 #### **3. Download and use 'DB Browser for SQLite' to open and run [claims.db](https://github.com/Gruppe8team/claims/blob/main/Databases/claims.db).**
 #### **4. Run [AutoClaim.java](https://github.com/Gruppe8team/claims/blob/main/src/main/java/claims/AutoClaim.java) in your IDE.**
+### **In Application:**
+#### **5. Sign up for your account as a customer, advisor(administrative code: advisor), or admin(administrative code: admin).**
+#### **6. Sign in with your username and password that you registered.**
+#### **7. Welcome to AutoClaim.**
 ## 
 
 ## Product Description: AutoClaim
