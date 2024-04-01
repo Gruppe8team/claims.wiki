@@ -1,4 +1,4 @@
-# ClaimCellController Class
+# ClaimCellController
 Controller for managing individual claim cells in a user interface.
 
 Author: Jiaye Chen
