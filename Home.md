@@ -44,6 +44,7 @@ Wiki Written by Cyrus Yang & Jiaye Chen:
    - ### Admin Controllers
      - ### [Admin Advisor Controller](https://github.com/Gruppe8team/claims/wiki/Admin-Advisor-Controller)
      - ### [Admin Claims Controller](https://github.com/Gruppe8team/claims/wiki/Admin-Claims-Controller)
+     - ### [Admin Controller](https://github.com/Gruppe8team/claims/wiki/Admin-Controller)
    - ### Advisor Controllers
    - ### Customer Controllers
 
