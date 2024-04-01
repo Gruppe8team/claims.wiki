@@ -14,7 +14,7 @@
 #### **3. Run [AutoClaim.java](https://github.com/Gruppe8team/claims/blob/main/src/main/java/claims/AutoClaim.java) in your IDE.**
 ## 
 
-## Project Description: AutoClaim
+## Product Description: AutoClaim
 
 AutoClaim is an innovative car insurance claims management platform designed to streamline the claims process for both users and advisors. Our platform offers a comprehensive suite of features aimed at enhancing user experience, ensuring security, and optimizing efficiency throughout the insurance claims journey.
 
