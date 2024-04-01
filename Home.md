@@ -51,7 +51,7 @@ Wiki Written by Cyrus Yang & Jiaye Chen:
      - ### [Admin Menu Controller](https://github.com/Gruppe8team/claims/wiki/Admin-Menu-Controller)
    - ### Advisor Controllers
      - ### [Advisor Claims Controller](https://github.com/Gruppe8team/claims/wiki/Advisor-Claims-Controller)
-     - ### [Admin Menu Controller](https://github.com/Gruppe8team/claims/wiki/Admin-Menu-Controller)
+     - ### [Advisor Controller](https://github.com/Gruppe8team/claims/wiki/Advisor-Controller)
      - ### [Admin Menu Controller](https://github.com/Gruppe8team/claims/wiki/Admin-Menu-Controller)
      - ### [Admin Menu Controller](https://github.com/Gruppe8team/claims/wiki/Admin-Menu-Controller)
      - ### [Admin Menu Controller](https://github.com/Gruppe8team/claims/wiki/Admin-Menu-Controller)
