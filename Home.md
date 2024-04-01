@@ -49,8 +49,15 @@ Wiki Written by Cyrus Yang & Jiaye Chen:
      - ### [Admin Detail Modify](https://github.com/Gruppe8team/claims/wiki/Admin-Detail-Modify)
      - ### [Admin Home Controller](https://github.com/Gruppe8team/claims/wiki/Admin-Home-Controller)
      - ### [Admin Menu Controller](https://github.com/Gruppe8team/claims/wiki/Admin-Menu-Controller)
-     - ### [Admin Policies Controller](https://github.com/Gruppe8team/claims/wiki/Admin-Policies-Controller)
    - ### Advisor Controllers
+     - ### [Advisor Claims Controller](https://github.com/Gruppe8team/claims/wiki/Advisor-Claims-Controller)
+     - ### [Admin Menu Controller](https://github.com/Gruppe8team/claims/wiki/Admin-Menu-Controller)
+     - ### [Admin Menu Controller](https://github.com/Gruppe8team/claims/wiki/Admin-Menu-Controller)
+     - ### [Admin Menu Controller](https://github.com/Gruppe8team/claims/wiki/Admin-Menu-Controller)
+     - ### [Admin Menu Controller](https://github.com/Gruppe8team/claims/wiki/Admin-Menu-Controller)
+     - ### [Admin Menu Controller](https://github.com/Gruppe8team/claims/wiki/Admin-Menu-Controller)
+     - ### [Admin Menu Controller](https://github.com/Gruppe8team/claims/wiki/Admin-Menu-Controller)
+     - ### [Admin Menu Controller](https://github.com/Gruppe8team/claims/wiki/Admin-Menu-Controller)
    - ### Customer Controllers
 
 ## [Features:](https://github.com/Gruppe8team/claims/wiki/Features)
