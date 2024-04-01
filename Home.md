@@ -9,12 +9,21 @@
 ## 
 #### **This page is for the main wiki explanation of AutoClaim.**
 ## 
-## Project Description:
-### //aaa
+
+## Project Description: AutoClaim
+
+AutoClaim is an innovative car insurance claims management platform designed to streamline the claims process for both users and advisors. Our platform offers a comprehensive suite of features aimed at enhancing user experience, ensuring security, and optimizing efficiency throughout the insurance claims journey.
+
+For users, AutoClaim provides a user-friendly registration process, allowing for seamless account creation. Once registered, users benefit from remote service capabilities, enabling them to initiate and manage claims from anywhere. The modern login page and dashboard provide intuitive interfaces, while the claim tracker feature keeps users informed about claim status updates in real-time.
+
+On the advisor side, AutoClaim empowers advisors with robust tools for claim review, file access, and status updates. Administrators have full control over user accounts with features like account controller and password security, ensuring data integrity and privacy. The visible logo design reinforces brand identity, leaving a memorable impression on users.
+
+In summary, AutoClaim revolutionizes the car insurance claims process by combining user-centric features with advanced security measures, resulting in a seamless and efficient experience for all stakeholders.
+##
+
 **Within this collection explains all the important codes and explanations.
 Click on the links below to learn more about each class:**
-Wiki Written by Cyrus Yang:
-## Warning! The current wiki is deprecated, please wait as updates will be added in later conditions
+Wiki Written by Cyrus Yang & Jiaye Chen:
 
 ## Directory of Classes:
 
