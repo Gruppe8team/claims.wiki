@@ -6,8 +6,8 @@
   - The User Type Switch feature provides a seamless login experience by allowing users to select their user type directly from the login page. If the email and password entered during login do not match the user type selected during registration, authentication will fail, ensuring that users are directed to the appropriate landing page corresponding to their registered user type. This functionality enhances security and ensures that users can only access features and information relevant to their designated role within the AutoClaim system.
 ### All Info Access:
    - AutoClaim grants administrators comprehensive access to all user and claim information stored within the system. Admins can retrieve, review, and analyze extensive data sets, enabling informed decision-making, strategic planning, and effective resource allocation.
-### Visible Logo Design:
-   - The Visible Logo Design feature ensures that our brand logo is prominently displayed throughout the AutoClaim platform, creating a strong visual identity and fostering brand recognition. By prominently showcasing our logo, we enhance brand visibility and leave a lasting impression on customers, reinforcing brand loyalty and trust.
+### Administrative Code:
+   - By implementing the Administrative Code feature, administrators can maintain the integrity and security of the AutoClaim platform, mitigating the risk of unauthorized access and preserving the designated roles and responsibilities of advisors and administrators. This ensures that only authorized personnel have access to sensitive administrative functionalities, enhancing overall system security and compliance.
 ### Unique Account:
    - AutoClaim ensures that each user account created within the system is unique. Administrators can monitor and manage the creation of new accounts, preventing duplicate or unauthorized account registrations and maintaining data integrity and security.
 ### Age Restriction:
