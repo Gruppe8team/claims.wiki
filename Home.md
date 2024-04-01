@@ -63,7 +63,6 @@ Wiki Written by Cyrus Yang & Jiaye Chen:
      - ### [Edit Controller](https://github.com/Gruppe8team/claims/wiki/Edit-Controller)
      - ### [Home Controller](https://github.com/Gruppe8team/claims/wiki/Home-Controller)
      - ### [My Claims Controller](https://github.com/Gruppe8team/claims/wiki/My-Claims-Controller)
-     - ### [My Insurance Controller](https://github.com/Gruppe8team/claims/wiki/My-Insurance-Controller)
 
 ## [Features:](https://github.com/Gruppe8team/claims/wiki/Features)
    - ### [Customer Features](https://github.com/Gruppe8team/claims/wiki/Customer-Features)
