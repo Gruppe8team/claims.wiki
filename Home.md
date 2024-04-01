@@ -52,12 +52,11 @@ Wiki Written by Cyrus Yang & Jiaye Chen:
    - ### Advisor Controllers
      - ### [Advisor Claims Controller](https://github.com/Gruppe8team/claims/wiki/Advisor-Claims-Controller)
      - ### [Advisor Controller](https://github.com/Gruppe8team/claims/wiki/Advisor-Controller)
-     - ### [Admin Menu Controller](https://github.com/Gruppe8team/claims/wiki/Admin-Menu-Controller)
-     - ### [Admin Menu Controller](https://github.com/Gruppe8team/claims/wiki/Admin-Menu-Controller)
-     - ### [Admin Menu Controller](https://github.com/Gruppe8team/claims/wiki/Admin-Menu-Controller)
-     - ### [Admin Menu Controller](https://github.com/Gruppe8team/claims/wiki/Admin-Menu-Controller)
-     - ### [Admin Menu Controller](https://github.com/Gruppe8team/claims/wiki/Admin-Menu-Controller)
-     - ### [Admin Menu Controller](https://github.com/Gruppe8team/claims/wiki/Admin-Menu-Controller)
+     - ### [Advisor Edit Controller](https://github.com/Gruppe8team/claims/wiki/Advisor-Edit-Controller)
+     - ### [Advisor Home Controller](https://github.com/Gruppe8team/claims/wiki/Advisor-Home-Controller)
+     - ### [Advisor Menu Controller](https://github.com/Gruppe8team/claims/wiki/Advisor-Menue-Controller)
+     - ### [Advisor Policy Controller](https://github.com/Gruppe8team/claims/wiki/Advisor-Policy-Controller)
+     - ### [Claim List GUI Controller](https://github.com/Gruppe8team/claims/wiki/Claim-List-GUI-Controller)
    - ### Customer Controllers
 
 ## [Features:](https://github.com/Gruppe8team/claims/wiki/Features)
