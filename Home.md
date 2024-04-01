@@ -30,9 +30,11 @@ Wiki Written by Cyrus Yang & Jiaye Chen:
    - ### [User](https://github.com/Gruppe8team/claims/wiki/User)
    - ### [Advisor](https://github.com/Gruppe8team/claims/wiki/Advisor)
    - ### [Customer](https://github.com/Gruppe8team/claims/wiki/Customer)
+   - ### [Admin](https://github.com/Gruppe8team/claims/wiki/Admin)
    - ### [Claims](https://github.com/Gruppe8team/claims/wiki/Claims)
    - ### [Policies](https://github.com/Gruppe8team/claims/wiki/Policies)
    - ### [Vehicle](https://github.com/Gruppe8team/claims/wiki/Vehicle)
+   - ### [Model](https://github.com/Gruppe8team/claims/wiki/Model)
 
 ## Controllers:
 
