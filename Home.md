@@ -40,6 +40,7 @@ Wiki Written by Cyrus Yang & Jiaye Chen:
    - ### [Claim Cell Controller](https://github.com/Gruppe8team/claims/wiki/Claim-Cell-Controller)
    - ### [Error Login Issues Controller](https://github.com/Gruppe8team/claims/wiki/Error-Login-Issues-Controller)
    - ### [Login Controller](https://github.com/Gruppe8team/claims/wiki/Login-Controller)
+   - ### [Register GUI Controller](https://github.com/Gruppe8team/claims/wiki/Register-GUI-Controller)
 
 ## [Features:](https://github.com/Gruppe8team/claims/wiki/Features)
    - ### [Customer Features](https://github.com/Gruppe8team/claims/wiki/Customer-Features)
