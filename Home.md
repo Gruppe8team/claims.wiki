@@ -42,7 +42,7 @@ Wiki Written by Cyrus Yang & Jiaye Chen:
    - ### [Login Controller](https://github.com/Gruppe8team/claims/wiki/Login-Controller)
    - ### [Register GUI Controller](https://github.com/Gruppe8team/claims/wiki/Register-GUI-Controller)
    - ### Admin Controllers
-    - ### [Admin Advisor Controller](https://github.com/Gruppe8team/claims/wiki/Admin-Advisor-Controller)
+   - - ### [Admin Advisor Controller](https://github.com/Gruppe8team/claims/wiki/Admin-Advisor-Controller)
    - ### Advisor Controllers
    - ### Customer Controllers
 
