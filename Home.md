@@ -58,6 +58,12 @@ Wiki Written by Cyrus Yang & Jiaye Chen:
      - ### [Advisor Policy Controller](https://github.com/Gruppe8team/claims/wiki/Advisor-Policy-Controller)
      - ### [Claim List GUI Controller](https://github.com/Gruppe8team/claims/wiki/Claim-List-GUI-Controller)
    - ### Customer Controllers
+     - ### [Customer Menu Controller](https://github.com/Gruppe8team/claims/wiki/Customer-Menu-Controller)
+     - ### [Customer Controller](https://github.com/Gruppe8team/claims/wiki/Customer-Controller)
+     - ### [Edit Controller](https://github.com/Gruppe8team/claims/wiki/Edit-Controller)
+     - ### [Home Controller](https://github.com/Gruppe8team/claims/wiki/Home-Controller)
+     - ### [My Claims Controller](https://github.com/Gruppe8team/claims/wiki/My-Claims-Controller)
+     - ### [My Insurance Controller](https://github.com/Gruppe8team/claims/wiki/My-Insurance-Controller)
 
 ## [Features:](https://github.com/Gruppe8team/claims/wiki/Features)
    - ### [Customer Features](https://github.com/Gruppe8team/claims/wiki/Customer-Features)
