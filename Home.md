@@ -1,4 +1,4 @@
-# AutoClaim --- Team8                                        ![image](https://github.com/Gruppe8team/claims/blob/main/Logo.png?raw=true)
+![image](https://github.com/Gruppe8team/claims/blob/main/Logo.png?raw=true)# AutoClaim --- Team8
 ## Members of Our Team: 
    - #### [Jiaye Chen](https://github.com/JiayeC/claims)
    - #### [Joshua Zuker](https://github.com/zuker-joshua/claims)
