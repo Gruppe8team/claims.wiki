@@ -1,6 +1,4 @@
-# Welcome to AutoClaim <div style="text-align: right;">
-    <img src="https://github.com/Gruppe8team/claims/blob/main/Logo.png?raw=true" alt="logo" style="float: right;">
-</div>
+# Welcome to AutoClaim <img src="https://github.com/Gruppe8team/claims/blob/main/Logo.png?raw=true" alt="logo" style="float: right;">
 
 ## Members of Team 8: 
    - #### [Jiaye Chen](https://github.com/JiayeC/claims)
